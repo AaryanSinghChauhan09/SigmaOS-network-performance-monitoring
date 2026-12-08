@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! SigmaOS-network-performance-monitoring — CLI over real kernel
 //! network counters.
 //!
