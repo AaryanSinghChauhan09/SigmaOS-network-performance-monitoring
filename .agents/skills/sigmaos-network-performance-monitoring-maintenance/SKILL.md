@@ -1,6 +1,6 @@
 ---
 name: sigmaos-network-performance-monitoring-maintenance
-description: Maintain SigmaOS-network-performance-monitoring (system): Network Performance Monitoring
+description: "Maintain SigmaOS-network-performance-monitoring (system): Network Performance Monitoring"
 ---
 
 # SigmaOS-network-performance-monitoring Maintenance & Parity Skill
