@@ -7,7 +7,7 @@ description = "Network Performance Monitoring"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-network-performance-monitoring"]
 depends_on = []
 
 [maturity]
