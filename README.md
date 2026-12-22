@@ -1,6 +1,6 @@
 # SigmaOS-network-performance-monitoring
 
-- **Description:** Network Performance Monitoring
+- **Description:** Real network metrics.
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~632 non-empty LOC
 - **Tests:** `tests/` present

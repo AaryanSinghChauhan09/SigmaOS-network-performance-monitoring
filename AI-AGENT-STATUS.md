@@ -7,7 +7,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-network-performance-monitoring
-- **Description:** Network Performance Monitoring
+- **Description:** Real network metrics.
 - **Implementation:** Rust — 3 source file(s), ~642 LOC + 1 shell script(s), ~77 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 3

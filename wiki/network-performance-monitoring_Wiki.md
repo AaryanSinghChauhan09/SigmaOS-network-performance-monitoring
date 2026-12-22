@@ -1,6 +1,6 @@
 # SigmaOS-network-performance-monitoring Component Wiki
 
-Network Performance Monitoring
+Real network metrics.
 
 ## Component contract
 

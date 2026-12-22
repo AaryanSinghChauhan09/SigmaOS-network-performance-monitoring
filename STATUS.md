@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** Network Performance Monitoring
+- **Description:** Real network metrics.
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-network-performance-monitoring` · Version `0.1.0` · Kind `networking` · Category `Networking`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No

@@ -1,10 +1,10 @@
 # SigmaOS-network-performance-monitoring
 
-Network Performance Monitoring
+Real network metrics.
 
 ## Overview
 
-`SigmaOS-network-performance-monitoring` — Network Performance Monitoring. It follows the fleet-wide
+`SigmaOS-network-performance-monitoring` — Real network metrics.. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
