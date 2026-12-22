@@ -4,7 +4,7 @@ Network Performance Monitoring
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-network-performance-monitoring`
 - **Maturity:** Implemented
 - **Language:** rust
 
