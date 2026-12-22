@@ -3,7 +3,7 @@ name = "SigmaOS-network-performance-monitoring"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS network-performance-monitoring component - networking"
+description = "Real network metrics."
 
 [lib]
 name = "network_performance_monitoring"
