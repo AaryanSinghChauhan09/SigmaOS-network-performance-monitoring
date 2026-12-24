@@ -10,7 +10,7 @@ Apply this skill when aligning `SigmaOS-network-performance-monitoring` (`Networ
 ## 1. Domain Parity Benchmarks (Internal Reference Only)
 
 - **Debian Benchmark:** Debian `NetworkManager` / `systemd-networkd` / `iproute2` / `nftables` clean separation
-- **Linux Mint Benchmark:** Linux Mint zero-config Wi-Fi/Bluetooth tray UX and offline-friendly diagnostics
+- **Linux Mint Benchmark:** Linux Mint zero-config Wi-Fi/Bluetooth tray UX and Kali unprivileged/bounded packet-capture & network-audit diagnostics
 - **Contract:** `provides`: `sigmaos-network-performance-monitoring` · `depends_on`: none
 
 ## 2. Packaging, FHS & Identity Rules
