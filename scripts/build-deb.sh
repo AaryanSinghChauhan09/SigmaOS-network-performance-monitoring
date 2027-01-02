@@ -61,7 +61,7 @@ trap 'rm -rf "$STAGE"' EXIT
 mkdir -p "${STAGE}/DEBIAN" \
          "${STAGE}/usr/bin" \
          "${STAGE}/usr/share/doc/sigmaos-network-performance-monitoring"
-install -m 755 "target/${TARGET_SUBDIR}${PROFILE}/SigmaOS-network-performance-monitoring" \
+install -m 755 "target/${TARGET_SUBDIR}${PROFILE}/SigmaOS_network_performance_monitoring" \
         "${STAGE}/usr/bin/sigmaos-network-performance-monitoring"
 install -m 644 debian/copyright \
         "${STAGE}/usr/share/doc/sigmaos-network-performance-monitoring/copyright"
