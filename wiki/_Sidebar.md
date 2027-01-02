@@ -1,6 +1,7 @@
 ## SigmaOS-network-performance-monitoring
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-network-performance-monitoring — Development Plan
 - [network-performance-monitoring_Wiki](network-performance-monitoring_Wiki.md) — SigmaOS-network-performance-monitoring Component Wiki
 
 ## Fleet
